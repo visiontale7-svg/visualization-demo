@@ -77,6 +77,7 @@ export const TRANSLATIONS = {
     noTopicsGenerated: "No topics generated.",
     waitingSessionTitle: "Get ready 👀",
     waitingSessionSubtitle: "Waiting for the session to start",
+    swipeHint: "← Swipe to choose →",
   },
   jp: {
     whoAreYou: "名前を入力",
@@ -154,6 +155,7 @@ export const TRANSLATIONS = {
     noTopicsGenerated: "トピックが生成されませんでした。",
     waitingSessionTitle: "準備はいいですか 👀",
     waitingSessionSubtitle: "セッションの開始を待っています",
+    swipeHint: "← スワイプして選択 →",
   },
   cn: {
     whoAreYou: "输入你的名字",
@@ -231,6 +233,7 @@ export const TRANSLATIONS = {
     noTopicsGenerated: "未生成任何话题。",
     waitingSessionTitle: "准备好了吗 👀",
     waitingSessionSubtitle: "等待主持人开始",
+    swipeHint: "← 滑动选择 →",
   },
 };
 
